@@ -35,5 +35,7 @@ I currently exist in a superposition of *writing new features* and *debugging (m
 
 ![GitHub Contributions](https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=professorquantumuniverse&stats=true&credit=true)
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ProfessorQuantumUniverse&custom_title=My%20Stats%20%3E%3E%20ProfessorQuantumUniverse&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=github_dark_dimmed)](https://github-stats-extended.vercel.app/api?username=ProfessorQuantumUniverse&custom_title=My%20Stats%20%3E%3E%20ProfessorQuantumUniverse&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=github_dark_dimmed)
+
 ---
 ⭐️ *“If you wish to make an apple pie from scratch, you must first invent the universe.”* ― Carl Sagan
